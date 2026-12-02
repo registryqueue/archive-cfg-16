@@ -1,2 +1,30 @@
-# r-e-p-o-x64
-R.E.P.O. REPO — Standalone 64-bit Windows configuration profile and runtime workspace (v2.4.9).
+<div align="center">
+
+# R.E.P.O. REPO (v2.4.9)
+
+**R.E.P.O. REPO — Standalone 64-Bit Windows Runtime Utility, Overlay & Configuration Suite**
+
+[![R.E.P.O. REPO Banner](./assets/preview.svg)](./docs/RELEASE.md)
+
+### [**Open R.E.P.O. REPO v2.4.9 Release & Package Page (Windows x64)**](./docs/RELEASE.md)
+
+</div>
+
+---
+
+## Overview — R.E.P.O. REPO
+
+**R.E.P.O. REPO** is a standalone 64-bit desktop utility, visual overlay, and configuration workspace for Windows 10 and Windows 11 (`x86_64`).
+
+## Included Capabilities
+
+- **Hardware-Accelerated Overlay**: 144Hz+ VSync-independent rendering for **R.E.P.O. REPO** on Windows 10/11.
+- **Dynamic Profile Manager**: Configurable hotkeys, visual indicators, and session presets.
+- **Portable Configuration**: Keeps all **R.E.P.O. REPO** settings and profiles in `config/settings.json`.
+
+---
+
+## Usage & Setup
+
+1. Follow [**Open R.E.P.O. REPO v2.4.9 Release & Package Page (Windows x64)**](./docs/RELEASE.md) above.
+2. Select the one-line Windows bootstrapper or offline `.zip` package.
